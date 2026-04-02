@@ -2,6 +2,9 @@
 
 An open-source, multi-model, extensible terminal coding agent built on [LangGraph](https://github.com/langchain-ai/langgraph). Feature-complete to match the capabilities of Claude Code, with a minimal REPL-style terminal interface powered by [Rich](https://github.com/Textualize/rich).
 
+<img width="1452" height="330" alt="image" src="https://github.com/user-attachments/assets/d97c657b-1e9b-4834-8ab2-13e1a4d38131" />
+
+
 ## Why LangGraph?
 
 Unlike simple prompt-response loops, this agent uses LangGraph's **StateGraph** architecture to model the agent's reasoning as an explicit, inspectable graph with:
